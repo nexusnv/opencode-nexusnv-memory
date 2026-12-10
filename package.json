@@ -37,7 +37,7 @@
     "./tui": "./src/tui.tsx"
   },
   "dependencies": {
-    "@opencode/plugin": "2.0.29"
+    "@opencode/plugin": "2.5.1"
   },
   "peerDependencies": {
     "@opencode/theme": "2.0.29",
